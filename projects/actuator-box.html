@@ -1,0 +1,18 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex">
+<title>Actuator Control Assembly · Gabriel Schoene</title>
+<link rel="stylesheet" href="../style.css">
+</head>
+<body class="virtus">
+<header class="top"><a class="brand" href="../index.html">Gabriel Schoene</a>
+<nav><a href="../index.html#fsae">Formula SAE</a><a href="../index.html#field">Field AI</a><a href="../index.html#virtus">Virtus</a></nav></header>
+<main>
+<article><a class="back" href="../index.html#virtus">← Virtus Maritime</a><h1>Actuator Control Assembly</h1><p class="intro">Drive-by-wire steering, bucket and throttle, owned from CAD to vessel install.</p><div class="stats"><div><strong>26</strong><span>custom parts</span></div><div><strong>3</strong><span>actuators</span></div><div><strong>2</strong><span>relays</span></div></div><div class="pic wide ph " role="img" aria-label="Actuator box with lid off"><b>pic 4b</b><span>Actuator box with lid off</span></div><h3>Design</h3><ul><li>SolidWorks enclosure and actuator mounts: 26 custom parts (22 sheet metal, 4 printed).</li><li>Control PCB (<a href="vibe-board.html">actuator breakout board</a>).</li><li>Fixed a high idle with a spring coupler, so the throttle returns fully to zero without forcing the linkage.</li></ul><h3>Build</h3><ul><li>Bent the sheet metal on the press brake.</li><li>Crimped Mini-Fit Jr and built the harness.</li><li>Assembled the enclosure, calibrated all three actuators and installed it on the vessel.</li></ul><h3>Test</h3><p>I wrote a Python burn-in tool that drives the box over CAN (DroneCAN), sweeping each actuator and cycling both relays. It also has a mode that plays “Never Gonna Give You Up” on the actuators.</p><div class="gallery"><div class="pic ph " role="img" aria-label="Press brake bending an enclosure part"><b>pic 4c</b><span>Press brake bending an enclosure part</span></div><div class="pic ph " role="img" aria-label="Throttle spring coupler, close up"><b>pic 4d</b><span>Throttle spring coupler, close up</span></div><div class="pic ph " role="img" aria-label="Burn-in tool screenshot"><b>pic 4e</b><span>Burn-in tool screenshot</span></div><div class="pic ph " role="img" aria-label="Box installed on the vessel"><b>pic 4f</b><span>Box installed on the vessel</span></div></div></article>
+</main>
+<footer><a href="mailto:gabemschoene@gmail.com">gabemschoene@gmail.com</a><span>B.S. Electrical Engineering, UC Irvine, 2026</span></footer>
+</body>
+</html>

@@ -1,0 +1,18 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex">
+<title>GPS / GNSS Performance · Gabriel Schoene</title>
+<link rel="stylesheet" href="../style.css">
+</head>
+<body class="field">
+<header class="top"><a class="brand" href="../index.html">Gabriel Schoene</a>
+<nav><a href="../index.html#fsae">Formula SAE</a><a href="../index.html#field">Field AI</a><a href="../index.html#virtus">Virtus</a></nav></header>
+<main>
+<article><a class="back" href="../index.html#field">← Field AI</a><h1>GPS / GNSS Performance</h1><p class="intro">Taking reported GNSS covariance from 30+ m to consistently under 1 m.</p><div class="stats"><div><strong>30+ m</strong><span>before</span></div><div><strong><1 m</strong><span>after</span></div><div><strong>4</strong><span>payloads</span></div></div><div class="pic wide ph " role="img" aria-label="Payload with GPS antenna and shielding installed"><b>pic 3e</b><span>Payload with GPS antenna and shielding installed</span></div><h3>The problem</h3><p>Customer missions depended on GPS waypoint navigation, and the payloads couldn't hold a usable fix.</p><h3>What I did</h3><ul><li>Traced the interference to EMI from USB 3.x cameras.</li><li>Tested antennas, ground planes, shield placement and grounding approaches quickly to find what mattered.</li><li>Fabricated shielding and ground planes and improved the chassis grounding with a star strategy.</li><li>Turned the prototype into a repeatable retrofit and built 4 GPS payloads, 1–2 per week. All met the sub-1 m requirement.</li></ul><div class="gallery"><div class="pic ph " role="img" aria-label="Shielding and ground plane parts, close up"><b>pic 3f</b><span>Shielding and ground plane parts, close up</span></div><div class="pic ph " role="img" aria-label="Covariance plot, before and after"><b>pic 3g</b><span>Covariance plot, before and after</span></div><div class="pic ph " role="img" aria-label="Outdoor GPS test setup"><b>pic 3h</b><span>Outdoor GPS test setup</span></div></div></article>
+</main>
+<footer><a href="mailto:gabemschoene@gmail.com">gabemschoene@gmail.com</a><span>B.S. Electrical Engineering, UC Irvine, 2026</span></footer>
+</body>
+</html>
